@@ -145,9 +145,6 @@ permalink: /
         <a href="https://linkedin.com/in/renato-cm-filho" target="_blank" class="futuristic-btn">
           LinkedIn
         </a>
-        <a href="{{ '/assets/files/CV_Renato_MARTINS.pdf' | relative_url }}" target="_blank" class="futuristic-btn" style="color: #00D4FF !important; border-color: #00D4FF;">
-          <i class="fas fa-file-download" style="margin-right: 8px;"></i> CV
-        </a>
       </div>
     </div>
   </div>
