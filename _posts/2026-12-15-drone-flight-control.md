@@ -19,6 +19,8 @@ I planned the project and its risk register, then led the software development a
 
 ## Results so far
 
+In December 2026, the drone flew a 1 m square on its own, twice in a row, staying within 10 cm of the path.
+
 The flight software has been tested on the bench, with commands sent at 25 Hz.
 
 The controller is a PID with anti-windup. In simulation, its largest error is about 2 cm along the sides of a 1 m square. We checked it in both Python and MATLAB.
@@ -27,6 +29,6 @@ Flight is locked by default in the code. The software also stops the drone if th
 
 ## Next step
 
-The drone hasn't flown in closed loop yet. The first flights are planned for January 2027, and I'll update this page with the results.
+The next step is obstacle avoidance. I'll update this page with the results.
 
 The code belongs to the team, so it isn't public.
