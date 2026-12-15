@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" font-family="Arial, sans-serif">
+<rect width="1200" height="660" fill="#0b1f1d"/>
+<g fill="#12302d" stroke="#00D4FF" stroke-width="3"><rect x="80" y="110" width="270" height="110" rx="10"/><rect x="80" y="275" width="270" height="110" rx="10"/><rect x="80" y="440" width="270" height="110" rx="10"/><rect x="490" y="275" width="250" height="110" rx="10"/><rect x="880" y="275" width="250" height="110" rx="10" stroke="#E3A750"/></g>
+<g fill="none" stroke="#8ba29a" stroke-width="4"><path d="M350 165H420V330M350 495H420V330M350 330H474M740 330H864"/></g>
+<g fill="#8ba29a"><path d="M490 330l-18-10v20zM880 330l-18-10v20z"/></g>
+<g fill="#fff" font-size="29" text-anchor="middle"><text x="215" y="176">ONS maps</text><text x="215" y="341">NOAA GFS maps</text><text x="215" y="506">ECMWF maps</text><text x="615" y="341">Python app</text><text x="1005" y="341">PowerPoint</text></g>
+</svg>
