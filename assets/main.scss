@@ -447,3 +447,11 @@ a {
   .post-content mjx-container { overflow-x: auto; max-width: 100%; }
   .project-hero-img { height: 250px; }
 }
+
+/* Keep the content inside the window next to the sidebar */
+@media (min-width: 769px) {
+  .main-content { box-sizing: border-box; }
+}
+@media (min-width: 769px) and (max-width: 1100px) {
+  .main-content { padding: 0 2rem; }
+}
