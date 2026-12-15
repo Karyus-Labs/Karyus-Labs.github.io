@@ -2,8 +2,19 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>{% if page.title and page.title != "" %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-<meta name="description" content="{{ page.description | default: site.description }}">
+{% if page.title and page.title != "" %}{% assign head_title = page.title %}{% else %}{% assign head_title = site.author %}{% endif %}
+{% assign head_description = page.description | default: site.description %}
+{% assign head_image = page.image | default: "/assets/images/renato-aero.jpeg" %}
+<title>{{ head_title }} | {{ site.title }}</title>
+<meta name="description" content="{{ head_description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ head_title | escape }}">
+<meta property="og:description" content="{{ head_description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ head_image | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/karyus-logo-navigator.svg' | relative_url }}">
 <link rel="alternate icon" href="{{ '/assets/images/favicon.png' | relative_url }}">
