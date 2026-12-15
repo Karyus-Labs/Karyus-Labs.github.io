@@ -107,7 +107,7 @@ permalink: /
 
     <div class="project-card-mini">
       <div class="card-image">
-        <img src="https://raw.githubusercontent.com/Karyus-Labs/Karyus-Labs.github.io/1700f9bcc63828900708d4f3b11989d727c51c93/assets/images/ambmet-pipeline.png" alt="Weather maps to PowerPoint report">
+        <img src="{{ '/assets/images/weather-report.png' | relative_url }}" alt="Weather maps to PowerPoint report">
       </div>
       <div class="card-content">
         <h3>Automated weather report</h3>
