@@ -16,11 +16,9 @@ I wrote a Python app that does this work. It was a favour, not a paid job. I bui
 
 ## Where the maps come from
 
-| Source | Maps |
-|---|---|
-| ONS, the Brazilian grid operator | Daily forecasts, up to 10 days |
-| NOAA GFS | 24-hour precipitation over South America |
-| ECMWF | Weekly precipitation anomaly, 6 weeks |
+* ONS, the Brazilian grid operator: daily forecasts, up to 10 days.
+* NOAA GFS: 24-hour precipitation over South America.
+* ECMWF: weekly precipitation anomaly, 6 weeks.
 
 The app downloads finished maps. It doesn't process the raw model data.
 
