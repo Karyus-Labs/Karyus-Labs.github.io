@@ -4,7 +4,7 @@ title: "Automating a daily weather report"
 date: 2026-04-22
 categories: [Data Engineering, Automation]
 tags: [Python, Streamlit, python-pptx]
-image: /assets/images/weather-report.svg
+image: https://raw.githubusercontent.com/Karyus-Labs/Karyus-Labs.github.io/1700f9bcc63828900708d4f3b11989d727c51c93/assets/images/ambmet-pipeline.png
 description: "A Python app that downloads weather maps and fills in a PowerPoint report."
 ---
 
@@ -12,7 +12,7 @@ An environmental and meteorological consultancy prepared weather reports by hand
 
 I wrote a Python app that does this work. It was a favour, not a paid job. I built it between January and April 2026.
 
-![Weather maps go through a Python app into a PowerPoint report](/assets/images/weather-report.svg)
+![Illustration of the weather report work](https://raw.githubusercontent.com/Karyus-Labs/Karyus-Labs.github.io/1700f9bcc63828900708d4f3b11989d727c51c93/assets/images/ambmet-pipeline.png)
 
 ## Where the maps come from
 
