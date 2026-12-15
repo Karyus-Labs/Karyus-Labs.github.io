@@ -410,15 +410,40 @@ a {
 
 // 14. RESPONSIVIDADE (Padrão)
 @media (max-width: 768px) {
-  .sidebar { 
-    width: 100%; height: auto; position: relative; 
+  // Menu em faixa fina no topo
+  .sidebar, .sidebar:hover {
+    width: 100%; height: 56px;
+    position: sticky; top: 0;
+    flex-direction: row; align-items: center;
     border-right: none; border-bottom: 1px solid var(--karyus-blue);
+    box-shadow: none; flex-shrink: 0;
   }
-  .sidebar-logo { height: auto; padding: 2rem 0; }
-  .karyus-brand-static { width: 160px; max-width: none; }
+  .sidebar-logo {
+    width: 56px; height: 56px; flex-shrink: 0;
+    margin: 0; border-bottom: none;
+    .karyus-brand-static { width: 30px; }
+  }
+  .sidebar-nav {
+    flex-direction: row; justify-content: space-around;
+    a { padding: 16px 10px; }
+    a i { font-size: 1.15rem; }
+    a .nav-text { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; }
+  }
+  .sidebar-footer { display: none; }
 
-  .main-content { margin-left: 0; width: 100%; padding: 2rem; }
+  .main-content {
+    margin-left: 0; width: 100%; padding: 0 1.25rem; box-sizing: border-box;
+    .wrapper { padding: 0; }
+  }
   .glitch-text { font-size: 2.5rem !important; letter-spacing: 2px !important; }
-  .one-page-section { padding-top: 80px; padding-bottom: 80px; } 
+  .one-page-section {
+    padding-top: 60px; padding-bottom: 60px; min-height: 0; scroll-margin-top: 56px;
+    h2 { font-size: 2rem; }
+  }
+  .project-grid-compact { grid-template-columns: minmax(0, 1fr) !important; }
+  .engineer-container > div { min-width: 0 !important; flex: 1 1 100% !important; }
+  .post-container { padding: 40px 0 60px !important; }
+  .post-title { font-size: 1.7rem !important; overflow-wrap: break-word; }
+  .post-content mjx-container { overflow-x: auto; max-width: 100%; }
   .project-hero-img { height: 250px; }
 }
