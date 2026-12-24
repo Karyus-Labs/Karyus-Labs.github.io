@@ -19,7 +19,9 @@ I planned the project and its risk register, then led the software development a
 
 ## Results so far
 
-In December 2026, the drone flew a 1 m square on its own, twice in a row, staying within 10 cm of the path.
+In December 2026, the drone flew a 1 m square on its own in 6 flights (7 laps), always within 10 cm of the path.
+
+It also avoided obstacles in flight, using potential fields. We started with virtual obstacles and then used real ones, including one that moved and was tracked by OptiTrack.
 
 The flight software has been tested on the bench, with commands sent at 25 Hz.
 
@@ -29,6 +31,6 @@ Flight is locked by default in the code. The software also stops the drone if th
 
 ## Next step
 
-The next step is obstacle avoidance. I'll update this page with the results.
+The next step is the final demonstration, planned for January 2027. I'll update this page with the results.
 
 The code belongs to the team, so it isn't public.
