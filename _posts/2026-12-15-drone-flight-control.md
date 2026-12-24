@@ -21,7 +21,7 @@ I planned the project and its risk register, then led the software development a
 
 In December 2026, the drone flew a 1 m square on its own in 6 flights (7 laps), always within 10 cm of the path.
 
-It also avoided obstacles in flight, using potential fields. We started with virtual obstacles and then used real ones, including one that moved and was tracked by OptiTrack.
+It also avoided obstacles in flight, using potential fields. We started with virtual obstacles and then used a real one that moved and was tracked by OptiTrack.
 
 The flight software has been tested on the bench, with commands sent at 25 Hz.
 
