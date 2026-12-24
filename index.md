@@ -73,7 +73,7 @@ permalink: /
       <h3 style="color: #00D4FF; margin-bottom: 0.5rem;">Drone flight control, Centrale Méditerranée</h3>
       <p class="entry-meta">Student project lead, team of five | Marseille, France | February 2026 to present</p>
       <p>We are working toward autonomous flight of a DJI RoboMaster TT. OptiTrack cameras measure the position of the drone, and a Python program sends the commands over Wi-Fi.</p>
-      <p>The flight software has been bench-tested with commands sent at 25 Hz. In simulation, the controller stays within about <strong>2 cm</strong> of the path along the sides of a 1 m square. In December 2026, the drone flew a 1 m square on its own, twice in a row, staying within 10 cm of the path. The next step is obstacle avoidance.</p>
+      <p>The flight software has been bench-tested with commands sent at 25 Hz. In simulation, the controller stays within about <strong>2 cm</strong> of the path along the sides of a 1 m square. In December 2026, the drone flew a 1 m square on its own in 6 flights (7 laps), always within 10 cm of the path. It also avoided obstacles in flight, first virtual ones and then real ones, including one that moved and was tracked by OptiTrack. The next step is the final demonstration, planned for January 2027.</p>
       <a href="{{ drone_post.url | relative_url }}" class="compact-link">Read more</a>
     </div>
 
